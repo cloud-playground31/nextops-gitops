@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nextops-ui
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: nextops-ui
+  template:
+    metadata:
+      labels:
+        app: nextops-ui
+    spec:
+      containers:
+        - name: nextops-ui
+          image: nextopsmultienv.azurecr.io/nextops-ui:latest
+          ports:
+            - containerPort: 80
