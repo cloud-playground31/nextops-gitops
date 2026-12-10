@@ -5,4 +5,4 @@ resources:
   - ../../base
 images:
   - name: nextopsmultienv.azurecr.io/nextops-ui:latest
-    newTag: initial
+    newTag: 713b880236919ca6822bff820d6c7e97f2ee8f18
